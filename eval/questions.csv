@@ -1,0 +1,69 @@
+id,question,gold_sources
+q01,Do I need a food safety plan for my restaurant kitchen?,applying-food-hygiene-haccp-principles
+q02,What is a hygiene code and do I have to follow one?,applying-food-hygiene-haccp-principles
+q03,How do I tell guests about allergens in dishes that are not pre-packed?,applying-food-hygiene-haccp-principles;labelling-food
+q04,What should I do about mice or insects in my kitchen?,applying-food-hygiene-haccp-principles
+q05,I cook meals at home and sell them online. Which hygiene rules apply?,applying-food-hygiene-haccp-principles
+q06,Which allergens must be listed on the label of pre-packed meals I sell?,labelling-food
+q07,What is the difference between best before and use by dates?,labelling-food
+q08,Can I put health claims like 'low fat' on my packaged desserts?,labelling-food
+q09,What must the label say if there is a risk of cross-contamination with nuts?,labelling-food
+q10,Do I need to register my food business with the NVWA?,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority
+q11,Who checks if the food products I sell are safe?,commodities-act
+q12,How do I report an unsafe product?,commodities-act
+q13,Do customers have to pay extra for a plastic takeaway container?,customers-must-pay-for-plastic-cups-and-containers
+q14,How much should I charge for a disposable plastic coffee cup?,customers-must-pay-for-plastic-cups-and-containers
+q15,Can I give plastic cups for free if guests drink on site?,customers-must-pay-for-plastic-cups-and-containers
+q16,Can customers bring their own container for takeaway food?,customers-must-pay-for-plastic-cups-and-containers
+q17,Are delivery orders in plastic containers covered by the plastic rules?,customers-must-pay-for-plastic-cups-and-containers
+q18,Do I need an alcohol licence to serve beer in my restaurant?,selling-serving-alcohol
+q19,How must staff check the age of customers who buy alcohol?,selling-serving-alcohol
+q20,Can I sell wine online with food delivery orders?,selling-serving-alcohol
+q21,What is the Register of Social Hygiene?,selling-serving-alcohol
+q22,What are the conditions for getting an alcohol licence?,selling-serving-alcohol
+q23,How do age checks work when alcohol is sold through a web shop?,selling-serving-alcohol
+q24,Do I need a licence to play background music in my restaurant?,licences-playing-music
+q25,How much does a music licence cost?,licences-playing-music
+q26,Can I show a football match on TV to my guests?,applying-for-licence-use-television-images
+q27,Do I need a permit to put tables outside my restaurant?,terrace-permit
+q28,Can my municipality limit my terrace to a season?,terrace-permit
+q29,What does a terrace permit cost?,terrace-permit;municipal-tax-encroachments-public-land
+q30,Are guests allowed to smoke on my terrace?,terrace-permit;ban-smoking-workplace
+q31,Can I have a smoking room inside my cafe?,ban-smoking-workplace
+q32,Does the smoking ban also cover e-cigarettes and herbal products?,ban-smoking-workplace
+q33,What is the fine for breaking the smoking ban?,ban-smoking-workplace
+q34,Can I stay open later than the normal closing time?,dispensation-closing-times-catering-industry
+q35,How do I get a one-off exemption to open late for a special night?,dispensation-closing-times-catering-industry
+q36,My kitchen staff work in a loud environment. Do I need hearing protection rules?,harmful-noise-levels
+q37,What is the minimum floor area for an alcohol licence?,layout-and-construction-requirements-for-catering-establishments
+q38,What ventilation rules apply to a restaurant?,layout-and-construction-requirements-for-catering-establishments
+q39,Does my restaurant have to be accessible for wheelchair users?,layout-and-construction-requirements-for-catering-establishments
+q40,What fire safety rules apply to my restaurant?,layout-and-construction-requirements-for-catering-establishments
+q41,Neighbours complain about noise from my bar. Which rules apply?,noise-regulations
+q42,Where can I find the noise limits for my location?,noise-regulations
+q43,Can I give a voucher instead of a refund when I cannot deliver an order?,offering-credit-notes-or-vouchers
+q44,How long must a gift card stay valid?,offering-credit-notes-or-vouchers
+q45,Do I need an operating permit to open a restaurant?,operating-permit-catering-establishment
+q46,I am taking over an existing restaurant. Do I need a new operating permit?,operating-permit-catering-establishment
+q47,What happens if I run my cafe without the right permit?,operating-permit-catering-establishment
+q48,Is my foreign chef diploma recognised in the Netherlands?,professional-qualifications
+q49,What is the General Municipal By-Law and why does it matter for my restaurant?,public-order-and-safety
+q50,Can I hire a 15-year-old to work in my restaurant?,employment-young-people
+q51,What work can 16 and 17-year-olds do in hospitality?,employment-young-people
+q52,Can students do holiday work in my kitchen?,employment-young-people
+q53,Can I sell cigarettes in my restaurant?,sales-tobacco
+q54,Can I display tobacco packs behind my counter?,sales-tobacco
+q55,When am I allowed to receive deliveries from suppliers in the city centre?,supply-times
+q56,Can I get an exemption from loading and unloading times?,supply-times
+q57,How do I check the identity of a new employee?,verifying-identity-documents
+q58,How long must I keep a copy of my employee's ID?,verifying-identity-documents
+q59,How do I check if a new employee is allowed to work in the Netherlands?,verifying-identity-documents
+q60,Do I need a permit to put a menu board on the pavement?,stalls-displays-kiddie-rides
+q61,Do I pay tax for using municipal land for my terrace or display?,municipal-tax-encroachments-public-land
+q62,Do I need a permit for a gaming machine in my cafe?,permit-gaming-machine-amusement-arcade
+q63,I want to run a food stand at a festival. Which hygiene rules apply?,applying-food-hygiene-haccp-principles
+q64,Can I sell alcohol at a market or event stall?,selling-serving-alcohol
+q65,Do I need an event licence for a street party in front of my restaurant?,event-licence
+q66,Do I need a permit to rebuild my restaurant kitchen?,layout-and-construction-requirements-for-catering-establishments;operating-permit-catering-establishment
+q67,I run a food truck that moves around the city. Which licence do I need?,applying-market-traders-licence;applying-street-traders-licence
+q68,Do I need permission to sell food at a weekly market?,applying-market-permit

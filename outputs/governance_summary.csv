@@ -1,0 +1,9 @@
+,value
+Pages scraped,37.0
+Pages in scope for restaurant partners,29.0
+In-scope pages with a review date in the last 12 months,4.0
+In-scope pages with a review date older than 12 months,6.0
+In-scope pages with no review date in the page data,19.0
+Governed chunks,187.0
+Chunk pairs on different pages that overlap (cosine >= 0.35),10.0
+Share of in-scope raw text removed as navigation or link lists (%),32.6

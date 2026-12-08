@@ -1,0 +1,121 @@
+kb,id,question,gold,rank,top1,top1_score
+A raw,h01,we want to put 6 small tables in front of the shop in summer. permit needed?,terrace-permit,,stalls-displays-kiddie-rides,8.93
+A raw,h02,can my staff sell a bottle of wine to someone who looks 17?,selling-serving-alcohol,2.0,verifying-identity-documents,9.85
+A raw,h03,is it ok to give free plastic forks and boxes with every order?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,16.18
+A raw,h04,the city says I can only unload my fish delivery before 11. is that a real rule?,supply-times,3.0,selling-serving-alcohol,9.18
+A raw,h05,can a guest vape inside if the windows are open?,ban-smoking-workplace,1.0,ban-smoking-workplace,6.18
+A raw,h06,my nephew is 14. can he help in the kitchen at weekends?,employment-young-people,1.0,employment-young-people,9.06
+A raw,h07,which papers do I need before a new cook starts working?,verifying-identity-documents,3.0,selling-serving-alcohol,7.29
+A raw,h08,customer is allergic to sesame. what do I have to tell them about my dishes?,applying-food-hygiene-haccp-principles;labelling-food,,games-chance,6.88
+A raw,h09,we play spotify in the restaurant. do we have to pay for that?,licences-playing-music,1.0,licences-playing-music,9.17
+A raw,h10,want to stay open until 4 am on new years eve. how?,dispensation-closing-times-catering-industry,,games-chance,9.66
+A raw,h11,someone from the NVWA visited. what are they allowed to check?,commodities-act;applying-food-hygiene-haccp-principles,4.0,verifying-identity-documents,7.84
+A raw,h12,I bought a restaurant from the old owner. can I keep using his permit?,operating-permit-catering-establishment,10.0,dispensation-closing-times-catering-industry,10.49
+A raw,h13,we got a complaint that our extractor fan is too loud at night,noise-regulations,,layout-and-construction-requirements-for-catering-establishments,4.62
+A raw,h14,can I put an advertising sign next to the door on the street?,stalls-displays-kiddie-rides,6.0,applying-street-traders-licence,12.17
+A raw,h15,order was cancelled because we ran out of food. must I pay the money back or is a coupon ok?,offering-credit-notes-or-vouchers,,betting-lottery-tax,7.54
+A raw,h16,do I need to list ingredients on the sauces I sell in jars?,labelling-food,1.0,labelling-food,13.44
+A raw,h17,is there a minimum size for a bar if I want to serve alcohol?,layout-and-construction-requirements-for-catering-establishments,3.0,selling-serving-alcohol,10.12
+A raw,h18,how long can I keep the copy of a former worker's passport?,verifying-identity-documents,1.0,verifying-identity-documents,10.63
+A raw,h19,can we sell vapes at the counter of our snack bar?,sales-tobacco,2.0,selling-serving-alcohol,7.48
+A raw,h20,I want to sell my homemade cakes from home through the app. rules?,applying-food-hygiene-haccp-principles;registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,1.0,applying-food-hygiene-haccp-principles,8.82
+A raw,h21,is there a charge for using the street for my outdoor seating?,municipal-tax-encroachments-public-land;terrace-permit,1.0,municipal-tax-encroachments-public-land,7.28
+A raw,h22,can we show the champions league final on a big screen?,applying-for-licence-use-television-images,2.0,event-licence,9.65
+A raw,h23,our dishwasher area is very loud. what must I do for my staff?,harmful-noise-levels,5.0,verifying-identity-documents,6.81
+A raw,h24,can I deliver beer together with pizza orders?,selling-serving-alcohol,1.0,selling-serving-alcohol,5.17
+A raw,h25,do the plastic cup rules apply if the customer eats at my table?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,15.81
+A raw,h26,my cook has a culinary diploma from Syria. is it valid here?,professional-qualifications,2.0,verifying-identity-documents,5.34
+A raw,h27,what local rules does the gemeente have for cafes?,public-order-and-safety,,stalls-displays-kiddie-rides,5.25
+A raw,h28,can I put a slot machine in my snack bar?,permit-gaming-machine-amusement-arcade,1.0,permit-gaming-machine-amusement-arcade,10.18
+A raw,h29,we want to sell burgers from a van at different spots. which licence?,applying-market-traders-licence;applying-street-traders-licence,1.0,applying-market-traders-licence,11.38
+A raw,h30,do I need a plan for cleaning and temperature checks in the kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,6.69
+B sections,h01,we want to put 6 small tables in front of the shop in summer. permit needed?,terrace-permit,8.0,playground-and-amusement-equipment,6.6
+B sections,h02,can my staff sell a bottle of wine to someone who looks 17?,selling-serving-alcohol,1.0,selling-serving-alcohol,7.23
+B sections,h03,is it ok to give free plastic forks and boxes with every order?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,16.23
+B sections,h04,the city says I can only unload my fish delivery before 11. is that a real rule?,supply-times,7.0,cannabis-sale-coffeeshop,7.33
+B sections,h05,can a guest vape inside if the windows are open?,ban-smoking-workplace,2.0,sales-tobacco,4.79
+B sections,h06,my nephew is 14. can he help in the kitchen at weekends?,employment-young-people,1.0,employment-young-people,8.53
+B sections,h07,which papers do I need before a new cook starts working?,verifying-identity-documents,,selling-serving-alcohol,8.27
+B sections,h08,customer is allergic to sesame. what do I have to tell them about my dishes?,applying-food-hygiene-haccp-principles;labelling-food,,games-chance,7.35
+B sections,h09,we play spotify in the restaurant. do we have to pay for that?,licences-playing-music,2.0,betting-lottery-tax,7.21
+B sections,h10,want to stay open until 4 am on new years eve. how?,dispensation-closing-times-catering-industry,6.0,layout-and-construction-requirements-for-catering-establishments,6.92
+B sections,h11,someone from the NVWA visited. what are they allowed to check?,commodities-act;applying-food-hygiene-haccp-principles,,verifying-identity-documents,7.87
+B sections,h12,I bought a restaurant from the old owner. can I keep using his permit?,operating-permit-catering-establishment,2.0,selling-serving-alcohol,8.21
+B sections,h13,we got a complaint that our extractor fan is too loud at night,noise-regulations,,harmful-noise-levels,5.44
+B sections,h14,can I put an advertising sign next to the door on the street?,stalls-displays-kiddie-rides,,applying-street-traders-licence,12.88
+B sections,h15,order was cancelled because we ran out of food. must I pay the money back or is a coupon ok?,offering-credit-notes-or-vouchers,,games-chance,7.12
+B sections,h16,do I need to list ingredients on the sauces I sell in jars?,labelling-food,1.0,labelling-food,15.3
+B sections,h17,is there a minimum size for a bar if I want to serve alcohol?,layout-and-construction-requirements-for-catering-establishments,2.0,selling-serving-alcohol,10.92
+B sections,h18,how long can I keep the copy of a former worker's passport?,verifying-identity-documents,1.0,verifying-identity-documents,12.69
+B sections,h19,can we sell vapes at the counter of our snack bar?,sales-tobacco,2.0,selling-serving-alcohol,7.69
+B sections,h20,I want to sell my homemade cakes from home through the app. rules?,applying-food-hygiene-haccp-principles;registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,3.0,ban-smoking-workplace,8.0
+B sections,h21,is there a charge for using the street for my outdoor seating?,municipal-tax-encroachments-public-land;terrace-permit,5.0,applying-street-traders-licence,6.17
+B sections,h22,can we show the champions league final on a big screen?,applying-for-licence-use-television-images,2.0,event-licence,8.19
+B sections,h23,our dishwasher area is very loud. what must I do for my staff?,harmful-noise-levels,2.0,verifying-identity-documents,6.38
+B sections,h24,can I deliver beer together with pizza orders?,selling-serving-alcohol,2.0,employment-young-people,5.8
+B sections,h25,do the plastic cup rules apply if the customer eats at my table?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,17.73
+B sections,h26,my cook has a culinary diploma from Syria. is it valid here?,professional-qualifications,1.0,professional-qualifications,5.85
+B sections,h27,what local rules does the gemeente have for cafes?,public-order-and-safety,,operating-permit-catering-establishment,5.77
+B sections,h28,can I put a slot machine in my snack bar?,permit-gaming-machine-amusement-arcade,1.0,permit-gaming-machine-amusement-arcade,10.86
+B sections,h29,we want to sell burgers from a van at different spots. which licence?,applying-market-traders-licence;applying-street-traders-licence,2.0,applying-market-permit,10.78
+B sections,h30,do I need a plan for cleaning and temperature checks in the kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,7.83
+C governed,h01,we want to put 6 small tables in front of the shop in summer. permit needed?,terrace-permit,4.0,selling-serving-alcohol,5.7
+C governed,h02,can my staff sell a bottle of wine to someone who looks 17?,selling-serving-alcohol,1.0,selling-serving-alcohol,6.78
+C governed,h03,is it ok to give free plastic forks and boxes with every order?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,15.44
+C governed,h04,the city says I can only unload my fish delivery before 11. is that a real rule?,supply-times,5.0,applying-food-hygiene-haccp-principles,6.91
+C governed,h05,can a guest vape inside if the windows are open?,ban-smoking-workplace,2.0,sales-tobacco,4.52
+C governed,h06,my nephew is 14. can he help in the kitchen at weekends?,employment-young-people,1.0,employment-young-people,8.49
+C governed,h07,which papers do I need before a new cook starts working?,verifying-identity-documents,,selling-serving-alcohol,8.64
+C governed,h08,customer is allergic to sesame. what do I have to tell them about my dishes?,applying-food-hygiene-haccp-principles;labelling-food,,offering-credit-notes-or-vouchers,6.18
+C governed,h09,we play spotify in the restaurant. do we have to pay for that?,licences-playing-music,1.0,licences-playing-music,6.41
+C governed,h10,want to stay open until 4 am on new years eve. how?,dispensation-closing-times-catering-industry,4.0,layout-and-construction-requirements-for-catering-establishments,7.27
+C governed,h11,someone from the NVWA visited. what are they allowed to check?,commodities-act;applying-food-hygiene-haccp-principles,,verifying-identity-documents,7.89
+C governed,h12,I bought a restaurant from the old owner. can I keep using his permit?,operating-permit-catering-establishment,2.0,selling-serving-alcohol,8.13
+C governed,h13,we got a complaint that our extractor fan is too loud at night,noise-regulations,,harmful-noise-levels,5.21
+C governed,h14,can I put an advertising sign next to the door on the street?,stalls-displays-kiddie-rides,,applying-street-traders-licence,12.33
+C governed,h15,order was cancelled because we ran out of food. must I pay the money back or is a coupon ok?,offering-credit-notes-or-vouchers,,customers-must-pay-for-plastic-cups-and-containers,5.87
+C governed,h16,do I need to list ingredients on the sauces I sell in jars?,labelling-food,1.0,labelling-food,14.75
+C governed,h17,is there a minimum size for a bar if I want to serve alcohol?,layout-and-construction-requirements-for-catering-establishments,3.0,selling-serving-alcohol,10.41
+C governed,h18,how long can I keep the copy of a former worker's passport?,verifying-identity-documents,1.0,verifying-identity-documents,12.99
+C governed,h19,can we sell vapes at the counter of our snack bar?,sales-tobacco,2.0,selling-serving-alcohol,7.24
+C governed,h20,I want to sell my homemade cakes from home through the app. rules?,applying-food-hygiene-haccp-principles;registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,3.0,ban-smoking-workplace,7.59
+C governed,h21,is there a charge for using the street for my outdoor seating?,municipal-tax-encroachments-public-land;terrace-permit,4.0,applying-street-traders-licence,5.97
+C governed,h22,can we show the champions league final on a big screen?,applying-for-licence-use-television-images,2.0,event-licence,7.84
+C governed,h23,our dishwasher area is very loud. what must I do for my staff?,harmful-noise-levels,2.0,verifying-identity-documents,5.99
+C governed,h24,can I deliver beer together with pizza orders?,selling-serving-alcohol,2.0,employment-young-people,5.86
+C governed,h25,do the plastic cup rules apply if the customer eats at my table?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,16.87
+C governed,h26,my cook has a culinary diploma from Syria. is it valid here?,professional-qualifications,1.0,professional-qualifications,5.47
+C governed,h27,what local rules does the gemeente have for cafes?,public-order-and-safety,,operating-permit-catering-establishment,5.84
+C governed,h28,can I put a slot machine in my snack bar?,permit-gaming-machine-amusement-arcade,1.0,permit-gaming-machine-amusement-arcade,10.96
+C governed,h29,we want to sell burgers from a van at different spots. which licence?,applying-market-traders-licence;applying-street-traders-licence,2.0,applying-market-permit,10.19
+C governed,h30,do I need a plan for cleaning and temperature checks in the kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,7.56
+D governed + partner words,h01,we want to put 6 small tables in front of the shop in summer. permit needed?,terrace-permit,3.0,stalls-displays-kiddie-rides,10.03
+D governed + partner words,h02,can my staff sell a bottle of wine to someone who looks 17?,selling-serving-alcohol,2.0,verifying-identity-documents,8.03
+D governed + partner words,h03,is it ok to give free plastic forks and boxes with every order?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,15.74
+D governed + partner words,h04,the city says I can only unload my fish delivery before 11. is that a real rule?,supply-times,1.0,supply-times,12.57
+D governed + partner words,h05,can a guest vape inside if the windows are open?,ban-smoking-workplace,1.0,ban-smoking-workplace,7.41
+D governed + partner words,h06,my nephew is 14. can he help in the kitchen at weekends?,employment-young-people,1.0,employment-young-people,8.65
+D governed + partner words,h07,which papers do I need before a new cook starts working?,verifying-identity-documents,3.0,selling-serving-alcohol,5.92
+D governed + partner words,h08,customer is allergic to sesame. what do I have to tell them about my dishes?,applying-food-hygiene-haccp-principles;labelling-food,,offering-credit-notes-or-vouchers,6.17
+D governed + partner words,h09,we play spotify in the restaurant. do we have to pay for that?,licences-playing-music,1.0,licences-playing-music,9.08
+D governed + partner words,h10,want to stay open until 4 am on new years eve. how?,dispensation-closing-times-catering-industry,9.0,operating-permit-catering-establishment,7.56
+D governed + partner words,h11,someone from the NVWA visited. what are they allowed to check?,commodities-act;applying-food-hygiene-haccp-principles,10.0,verifying-identity-documents,7.67
+D governed + partner words,h12,I bought a restaurant from the old owner. can I keep using his permit?,operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,10.92
+D governed + partner words,h13,we got a complaint that our extractor fan is too loud at night,noise-regulations,1.0,noise-regulations,8.51
+D governed + partner words,h14,can I put an advertising sign next to the door on the street?,stalls-displays-kiddie-rides,,applying-street-traders-licence,12.45
+D governed + partner words,h15,order was cancelled because we ran out of food. must I pay the money back or is a coupon ok?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,7.09
+D governed + partner words,h16,do I need to list ingredients on the sauces I sell in jars?,labelling-food,1.0,labelling-food,12.26
+D governed + partner words,h17,is there a minimum size for a bar if I want to serve alcohol?,layout-and-construction-requirements-for-catering-establishments,3.0,selling-serving-alcohol,10.81
+D governed + partner words,h18,how long can I keep the copy of a former worker's passport?,verifying-identity-documents,1.0,verifying-identity-documents,14.87
+D governed + partner words,h19,can we sell vapes at the counter of our snack bar?,sales-tobacco,2.0,selling-serving-alcohol,7.05
+D governed + partner words,h20,I want to sell my homemade cakes from home through the app. rules?,applying-food-hygiene-haccp-principles;registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,5.0,sales-tobacco,7.42
+D governed + partner words,h21,is there a charge for using the street for my outdoor seating?,municipal-tax-encroachments-public-land;terrace-permit,1.0,terrace-permit,10.64
+D governed + partner words,h22,can we show the champions league final on a big screen?,applying-for-licence-use-television-images,1.0,applying-for-licence-use-television-images,10.09
+D governed + partner words,h23,our dishwasher area is very loud. what must I do for my staff?,harmful-noise-levels,1.0,harmful-noise-levels,5.81
+D governed + partner words,h24,can I deliver beer together with pizza orders?,selling-serving-alcohol,3.0,employment-young-people,5.71
+D governed + partner words,h25,do the plastic cup rules apply if the customer eats at my table?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,15.79
+D governed + partner words,h26,my cook has a culinary diploma from Syria. is it valid here?,professional-qualifications,4.0,verifying-identity-documents,4.89
+D governed + partner words,h27,what local rules does the gemeente have for cafes?,public-order-and-safety,3.0,ban-smoking-workplace,4.62
+D governed + partner words,h28,can I put a slot machine in my snack bar?,permit-gaming-machine-amusement-arcade,1.0,permit-gaming-machine-amusement-arcade,11.31
+D governed + partner words,h29,we want to sell burgers from a van at different spots. which licence?,applying-market-traders-licence;applying-street-traders-licence,1.0,applying-market-traders-licence,10.72
+D governed + partner words,h30,do I need a plan for cleaning and temperature checks in the kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,14.26

@@ -1,0 +1,5 @@
+question set,knowledge base,chunks,hit@1 %,hit@3 %,hit@5 %,MRR@10
+questions_holdout,A raw,213,43.3,66.7,73.3,0.557
+questions_holdout,B sections,231,30.0,63.3,66.7,0.482
+questions_holdout,C governed,187,33.3,63.3,76.7,0.504
+questions_holdout,D governed + partner words,187,56.7,80.0,86.7,0.678

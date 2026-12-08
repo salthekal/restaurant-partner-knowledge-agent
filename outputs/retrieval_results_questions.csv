@@ -1,0 +1,5 @@
+question set,knowledge base,chunks,hit@1 %,hit@3 %,hit@5 %,MRR@10
+questions,A raw,213,79.4,91.2,95.6,0.861
+questions,B sections,231,85.3,89.7,91.2,0.882
+questions,C governed,187,83.8,89.7,91.2,0.876
+questions,D governed + partner words,187,94.1,98.5,98.5,0.96

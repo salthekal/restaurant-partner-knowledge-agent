@@ -1,0 +1,273 @@
+kb,id,question,gold,rank,top1,top1_score
+A raw,q01,Do I need a food safety plan for my restaurant kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,9.79
+A raw,q02,What is a hygiene code and do I have to follow one?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,11.77
+A raw,q03,How do I tell guests about allergens in dishes that are not pre-packed?,applying-food-hygiene-haccp-principles;labelling-food,1.0,labelling-food,9.81
+A raw,q04,What should I do about mice or insects in my kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,4.79
+A raw,q05,I cook meals at home and sell them online. Which hygiene rules apply?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,12.25
+A raw,q06,Which allergens must be listed on the label of pre-packed meals I sell?,labelling-food,1.0,labelling-food,17.6
+A raw,q07,What is the difference between best before and use by dates?,labelling-food,1.0,labelling-food,14.17
+A raw,q08,Can I put health claims like 'low fat' on my packaged desserts?,labelling-food,1.0,labelling-food,14.4
+A raw,q09,What must the label say if there is a risk of cross-contamination with nuts?,labelling-food,1.0,labelling-food,23.13
+A raw,q10,Do I need to register my food business with the NVWA?,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,1.0,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,13.06
+A raw,q11,Who checks if the food products I sell are safe?,commodities-act,4.0,applying-food-hygiene-haccp-principles,9.9
+A raw,q12,How do I report an unsafe product?,commodities-act,1.0,commodities-act,13.7
+A raw,q13,Do customers have to pay extra for a plastic takeaway container?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,19.97
+A raw,q14,How much should I charge for a disposable plastic coffee cup?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,17.74
+A raw,q15,Can I give plastic cups for free if guests drink on site?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,27.92
+A raw,q16,Can customers bring their own container for takeaway food?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,20.25
+A raw,q17,Are delivery orders in plastic containers covered by the plastic rules?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,22.72
+A raw,q18,Do I need an alcohol licence to serve beer in my restaurant?,selling-serving-alcohol,1.0,selling-serving-alcohol,13.5
+A raw,q19,How must staff check the age of customers who buy alcohol?,selling-serving-alcohol,2.0,verifying-identity-documents,9.95
+A raw,q20,Can I sell wine online with food delivery orders?,selling-serving-alcohol,1.0,selling-serving-alcohol,15.5
+A raw,q21,What is the Register of Social Hygiene?,selling-serving-alcohol,1.0,selling-serving-alcohol,16.4
+A raw,q22,What are the conditions for getting an alcohol licence?,selling-serving-alcohol,1.0,selling-serving-alcohol,6.99
+A raw,q23,How do age checks work when alcohol is sold through a web shop?,selling-serving-alcohol,1.0,selling-serving-alcohol,18.12
+A raw,q24,Do I need a licence to play background music in my restaurant?,licences-playing-music,1.0,licences-playing-music,16.31
+A raw,q25,How much does a music licence cost?,licences-playing-music,1.0,licences-playing-music,12.32
+A raw,q26,Can I show a football match on TV to my guests?,applying-for-licence-use-television-images,1.0,applying-for-licence-use-television-images,9.96
+A raw,q27,Do I need a permit to put tables outside my restaurant?,terrace-permit,,dispensation-closing-times-catering-industry,6.09
+A raw,q28,Can my municipality limit my terrace to a season?,terrace-permit,1.0,terrace-permit,13.63
+A raw,q29,What does a terrace permit cost?,terrace-permit;municipal-tax-encroachments-public-land,1.0,terrace-permit,10.87
+A raw,q30,Are guests allowed to smoke on my terrace?,terrace-permit;ban-smoking-workplace,1.0,terrace-permit,15.33
+A raw,q31,Can I have a smoking room inside my cafe?,ban-smoking-workplace,1.0,ban-smoking-workplace,9.09
+A raw,q32,Does the smoking ban also cover e-cigarettes and herbal products?,ban-smoking-workplace,1.0,ban-smoking-workplace,19.63
+A raw,q33,What is the fine for breaking the smoking ban?,ban-smoking-workplace,1.0,ban-smoking-workplace,12.54
+A raw,q34,Can I stay open later than the normal closing time?,dispensation-closing-times-catering-industry,2.0,permit-closing-public-road,8.57
+A raw,q35,How do I get a one-off exemption to open late for a special night?,dispensation-closing-times-catering-industry,,sales-tobacco,9.19
+A raw,q36,My kitchen staff work in a loud environment. Do I need hearing protection rules?,harmful-noise-levels,1.0,harmful-noise-levels,15.77
+A raw,q37,What is the minimum floor area for an alcohol licence?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,19.62
+A raw,q38,What ventilation rules apply to a restaurant?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,9.45
+A raw,q39,Does my restaurant have to be accessible for wheelchair users?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,9.24
+A raw,q40,What fire safety rules apply to my restaurant?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,9.49
+A raw,q41,Neighbours complain about noise from my bar. Which rules apply?,noise-regulations,1.0,noise-regulations,6.04
+A raw,q42,Where can I find the noise limits for my location?,noise-regulations,2.0,event-licence,9.15
+A raw,q43,Can I give a voucher instead of a refund when I cannot deliver an order?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,17.82
+A raw,q44,How long must a gift card stay valid?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,19.02
+A raw,q45,Do I need an operating permit to open a restaurant?,operating-permit-catering-establishment,2.0,dispensation-closing-times-catering-industry,8.81
+A raw,q46,I am taking over an existing restaurant. Do I need a new operating permit?,operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,14.15
+A raw,q47,What happens if I run my cafe without the right permit?,operating-permit-catering-establishment,5.0,applying-market-permit,7.41
+A raw,q48,Is my foreign chef diploma recognised in the Netherlands?,professional-qualifications,1.0,professional-qualifications,12.95
+A raw,q49,What is the General Municipal By-Law and why does it matter for my restaurant?,public-order-and-safety,2.0,dispensation-closing-times-catering-industry,12.37
+A raw,q50,Can I hire a 15-year-old to work in my restaurant?,employment-young-people,1.0,employment-young-people,16.02
+A raw,q51,What work can 16 and 17-year-olds do in hospitality?,employment-young-people,1.0,employment-young-people,22.14
+A raw,q52,Can students do holiday work in my kitchen?,employment-young-people,1.0,employment-young-people,8.48
+A raw,q53,Can I sell cigarettes in my restaurant?,sales-tobacco,1.0,sales-tobacco,8.62
+A raw,q54,Can I display tobacco packs behind my counter?,sales-tobacco,1.0,sales-tobacco,13.11
+A raw,q55,When am I allowed to receive deliveries from suppliers in the city centre?,supply-times,,games-chance,6.02
+A raw,q56,Can I get an exemption from loading and unloading times?,supply-times,1.0,supply-times,18.7
+A raw,q57,How do I check the identity of a new employee?,verifying-identity-documents,1.0,verifying-identity-documents,14.09
+A raw,q58,How long must I keep a copy of my employee's ID?,verifying-identity-documents,1.0,verifying-identity-documents,16.26
+A raw,q59,How do I check if a new employee is allowed to work in the Netherlands?,verifying-identity-documents,1.0,verifying-identity-documents,10.44
+A raw,q60,Do I need a permit to put a menu board on the pavement?,stalls-displays-kiddie-rides,4.0,permit-activities-recreational-areas,7.67
+A raw,q61,Do I pay tax for using municipal land for my terrace or display?,municipal-tax-encroachments-public-land,1.0,municipal-tax-encroachments-public-land,19.68
+A raw,q62,Do I need a permit for a gaming machine in my cafe?,permit-gaming-machine-amusement-arcade,1.0,permit-gaming-machine-amusement-arcade,12.66
+A raw,q63,I want to run a food stand at a festival. Which hygiene rules apply?,applying-food-hygiene-haccp-principles,2.0,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,9.4
+A raw,q64,Can I sell alcohol at a market or event stall?,selling-serving-alcohol,1.0,selling-serving-alcohol,13.79
+A raw,q65,Do I need an event licence for a street party in front of my restaurant?,event-licence,1.0,event-licence,9.45
+A raw,q66,Do I need a permit to rebuild my restaurant kitchen?,layout-and-construction-requirements-for-catering-establishments;operating-permit-catering-establishment,3.0,applying-food-hygiene-haccp-principles,4.24
+A raw,q67,I run a food truck that moves around the city. Which licence do I need?,applying-market-traders-licence;applying-street-traders-licence,1.0,applying-market-traders-licence,5.83
+A raw,q68,Do I need permission to sell food at a weekly market?,applying-market-permit,2.0,applying-market-traders-licence,8.21
+B sections,q01,Do I need a food safety plan for my restaurant kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,9.62
+B sections,q02,What is a hygiene code and do I have to follow one?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,12.82
+B sections,q03,How do I tell guests about allergens in dishes that are not pre-packed?,applying-food-hygiene-haccp-principles;labelling-food,1.0,labelling-food,8.7
+B sections,q04,What should I do about mice or insects in my kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,5.72
+B sections,q05,I cook meals at home and sell them online. Which hygiene rules apply?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,10.97
+B sections,q06,Which allergens must be listed on the label of pre-packed meals I sell?,labelling-food,1.0,labelling-food,12.47
+B sections,q07,What is the difference between best before and use by dates?,labelling-food,1.0,labelling-food,15.86
+B sections,q08,Can I put health claims like 'low fat' on my packaged desserts?,labelling-food,1.0,labelling-food,14.2
+B sections,q09,What must the label say if there is a risk of cross-contamination with nuts?,labelling-food,1.0,labelling-food,28.2
+B sections,q10,Do I need to register my food business with the NVWA?,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,1.0,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,14.71
+B sections,q11,Who checks if the food products I sell are safe?,commodities-act,7.0,applying-food-hygiene-haccp-principles,10.46
+B sections,q12,How do I report an unsafe product?,commodities-act,1.0,commodities-act,16.14
+B sections,q13,Do customers have to pay extra for a plastic takeaway container?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,16.37
+B sections,q14,How much should I charge for a disposable plastic coffee cup?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,25.84
+B sections,q15,Can I give plastic cups for free if guests drink on site?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,25.08
+B sections,q16,Can customers bring their own container for takeaway food?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,25.63
+B sections,q17,Are delivery orders in plastic containers covered by the plastic rules?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,21.57
+B sections,q18,Do I need an alcohol licence to serve beer in my restaurant?,selling-serving-alcohol,1.0,selling-serving-alcohol,14.22
+B sections,q19,How must staff check the age of customers who buy alcohol?,selling-serving-alcohol,1.0,selling-serving-alcohol,10.65
+B sections,q20,Can I sell wine online with food delivery orders?,selling-serving-alcohol,1.0,selling-serving-alcohol,16.75
+B sections,q21,What is the Register of Social Hygiene?,selling-serving-alcohol,1.0,selling-serving-alcohol,16.74
+B sections,q22,What are the conditions for getting an alcohol licence?,selling-serving-alcohol,1.0,selling-serving-alcohol,9.78
+B sections,q23,How do age checks work when alcohol is sold through a web shop?,selling-serving-alcohol,1.0,selling-serving-alcohol,18.5
+B sections,q24,Do I need a licence to play background music in my restaurant?,licences-playing-music,1.0,licences-playing-music,19.5
+B sections,q25,How much does a music licence cost?,licences-playing-music,1.0,licences-playing-music,17.71
+B sections,q26,Can I show a football match on TV to my guests?,applying-for-licence-use-television-images,1.0,applying-for-licence-use-television-images,9.07
+B sections,q27,Do I need a permit to put tables outside my restaurant?,terrace-permit,,operating-permit-catering-establishment,7.29
+B sections,q28,Can my municipality limit my terrace to a season?,terrace-permit,1.0,terrace-permit,14.16
+B sections,q29,What does a terrace permit cost?,terrace-permit;municipal-tax-encroachments-public-land,1.0,terrace-permit,12.1
+B sections,q30,Are guests allowed to smoke on my terrace?,terrace-permit;ban-smoking-workplace,1.0,terrace-permit,18.61
+B sections,q31,Can I have a smoking room inside my cafe?,ban-smoking-workplace,1.0,ban-smoking-workplace,9.84
+B sections,q32,Does the smoking ban also cover e-cigarettes and herbal products?,ban-smoking-workplace,1.0,ban-smoking-workplace,22.23
+B sections,q33,What is the fine for breaking the smoking ban?,ban-smoking-workplace,1.0,ban-smoking-workplace,13.55
+B sections,q34,Can I stay open later than the normal closing time?,dispensation-closing-times-catering-industry,1.0,dispensation-closing-times-catering-industry,8.1
+B sections,q35,How do I get a one-off exemption to open late for a special night?,dispensation-closing-times-catering-industry,,sales-tobacco,10.68
+B sections,q36,My kitchen staff work in a loud environment. Do I need hearing protection rules?,harmful-noise-levels,1.0,harmful-noise-levels,16.78
+B sections,q37,What is the minimum floor area for an alcohol licence?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,19.17
+B sections,q38,What ventilation rules apply to a restaurant?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,10.9
+B sections,q39,Does my restaurant have to be accessible for wheelchair users?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,6.93
+B sections,q40,What fire safety rules apply to my restaurant?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,12.08
+B sections,q41,Neighbours complain about noise from my bar. Which rules apply?,noise-regulations,1.0,noise-regulations,6.56
+B sections,q42,Where can I find the noise limits for my location?,noise-regulations,1.0,noise-regulations,7.06
+B sections,q43,Can I give a voucher instead of a refund when I cannot deliver an order?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,17.9
+B sections,q44,How long must a gift card stay valid?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,15.18
+B sections,q45,Do I need an operating permit to open a restaurant?,operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,12.0
+B sections,q46,I am taking over an existing restaurant. Do I need a new operating permit?,operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,19.56
+B sections,q47,What happens if I run my cafe without the right permit?,operating-permit-catering-establishment,4.0,applying-market-permit,6.95
+B sections,q48,Is my foreign chef diploma recognised in the Netherlands?,professional-qualifications,1.0,professional-qualifications,14.29
+B sections,q49,What is the General Municipal By-Law and why does it matter for my restaurant?,public-order-and-safety,3.0,event-licence,11.93
+B sections,q50,Can I hire a 15-year-old to work in my restaurant?,employment-young-people,1.0,employment-young-people,14.78
+B sections,q51,What work can 16 and 17-year-olds do in hospitality?,employment-young-people,1.0,employment-young-people,13.83
+B sections,q52,Can students do holiday work in my kitchen?,employment-young-people,1.0,employment-young-people,11.24
+B sections,q53,Can I sell cigarettes in my restaurant?,sales-tobacco,1.0,sales-tobacco,9.53
+B sections,q54,Can I display tobacco packs behind my counter?,sales-tobacco,1.0,sales-tobacco,12.52
+B sections,q55,When am I allowed to receive deliveries from suppliers in the city centre?,supply-times,,employment-young-people,5.86
+B sections,q56,Can I get an exemption from loading and unloading times?,supply-times,1.0,supply-times,24.77
+B sections,q57,How do I check the identity of a new employee?,verifying-identity-documents,1.0,verifying-identity-documents,13.63
+B sections,q58,How long must I keep a copy of my employee's ID?,verifying-identity-documents,1.0,verifying-identity-documents,18.29
+B sections,q59,How do I check if a new employee is allowed to work in the Netherlands?,verifying-identity-documents,1.0,verifying-identity-documents,12.21
+B sections,q60,Do I need a permit to put a menu board on the pavement?,stalls-displays-kiddie-rides,9.0,permit-activities-recreational-areas,7.33
+B sections,q61,Do I pay tax for using municipal land for my terrace or display?,municipal-tax-encroachments-public-land,2.0,stalls-displays-kiddie-rides,19.86
+B sections,q62,Do I need a permit for a gaming machine in my cafe?,permit-gaming-machine-amusement-arcade,1.0,permit-gaming-machine-amusement-arcade,13.14
+B sections,q63,I want to run a food stand at a festival. Which hygiene rules apply?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,10.84
+B sections,q64,Can I sell alcohol at a market or event stall?,selling-serving-alcohol,1.0,selling-serving-alcohol,16.56
+B sections,q65,Do I need an event licence for a street party in front of my restaurant?,event-licence,1.0,event-licence,11.68
+B sections,q66,Do I need a permit to rebuild my restaurant kitchen?,layout-and-construction-requirements-for-catering-establishments;operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,7.29
+B sections,q67,I run a food truck that moves around the city. Which licence do I need?,applying-market-traders-licence;applying-street-traders-licence,7.0,ban-smoking-workplace,6.36
+B sections,q68,Do I need permission to sell food at a weekly market?,applying-market-permit,2.0,applying-market-traders-licence,9.0
+C governed,q01,Do I need a food safety plan for my restaurant kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,9.13
+C governed,q02,What is a hygiene code and do I have to follow one?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,12.51
+C governed,q03,How do I tell guests about allergens in dishes that are not pre-packed?,applying-food-hygiene-haccp-principles;labelling-food,1.0,labelling-food,8.27
+C governed,q04,What should I do about mice or insects in my kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,5.47
+C governed,q05,I cook meals at home and sell them online. Which hygiene rules apply?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,10.3
+C governed,q06,Which allergens must be listed on the label of pre-packed meals I sell?,labelling-food,1.0,labelling-food,11.66
+C governed,q07,What is the difference between best before and use by dates?,labelling-food,1.0,labelling-food,15.46
+C governed,q08,Can I put health claims like 'low fat' on my packaged desserts?,labelling-food,1.0,labelling-food,13.51
+C governed,q09,What must the label say if there is a risk of cross-contamination with nuts?,labelling-food,1.0,labelling-food,27.06
+C governed,q10,Do I need to register my food business with the NVWA?,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,1.0,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,14.05
+C governed,q11,Who checks if the food products I sell are safe?,commodities-act,8.0,applying-food-hygiene-haccp-principles,9.5
+C governed,q12,How do I report an unsafe product?,commodities-act,1.0,commodities-act,16.71
+C governed,q13,Do customers have to pay extra for a plastic takeaway container?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,15.68
+C governed,q14,How much should I charge for a disposable plastic coffee cup?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,24.29
+C governed,q15,Can I give plastic cups for free if guests drink on site?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,23.61
+C governed,q16,Can customers bring their own container for takeaway food?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,25.08
+C governed,q17,Are delivery orders in plastic containers covered by the plastic rules?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,20.23
+C governed,q18,Do I need an alcohol licence to serve beer in my restaurant?,selling-serving-alcohol,1.0,selling-serving-alcohol,13.44
+C governed,q19,How must staff check the age of customers who buy alcohol?,selling-serving-alcohol,2.0,verifying-identity-documents,10.13
+C governed,q20,Can I sell wine online with food delivery orders?,selling-serving-alcohol,1.0,selling-serving-alcohol,16.5
+C governed,q21,What is the Register of Social Hygiene?,selling-serving-alcohol,1.0,selling-serving-alcohol,15.7
+C governed,q22,What are the conditions for getting an alcohol licence?,selling-serving-alcohol,1.0,selling-serving-alcohol,9.3
+C governed,q23,How do age checks work when alcohol is sold through a web shop?,selling-serving-alcohol,1.0,selling-serving-alcohol,17.43
+C governed,q24,Do I need a licence to play background music in my restaurant?,licences-playing-music,1.0,licences-playing-music,19.06
+C governed,q25,How much does a music licence cost?,licences-playing-music,1.0,licences-playing-music,16.82
+C governed,q26,Can I show a football match on TV to my guests?,applying-for-licence-use-television-images,1.0,applying-for-licence-use-television-images,9.01
+C governed,q27,Do I need a permit to put tables outside my restaurant?,terrace-permit,,operating-permit-catering-establishment,7.49
+C governed,q28,Can my municipality limit my terrace to a season?,terrace-permit,1.0,terrace-permit,13.3
+C governed,q29,What does a terrace permit cost?,terrace-permit;municipal-tax-encroachments-public-land,1.0,terrace-permit,11.87
+C governed,q30,Are guests allowed to smoke on my terrace?,terrace-permit;ban-smoking-workplace,1.0,terrace-permit,17.39
+C governed,q31,Can I have a smoking room inside my cafe?,ban-smoking-workplace,1.0,ban-smoking-workplace,9.13
+C governed,q32,Does the smoking ban also cover e-cigarettes and herbal products?,ban-smoking-workplace,1.0,ban-smoking-workplace,20.38
+C governed,q33,What is the fine for breaking the smoking ban?,ban-smoking-workplace,1.0,ban-smoking-workplace,12.49
+C governed,q34,Can I stay open later than the normal closing time?,dispensation-closing-times-catering-industry,1.0,dispensation-closing-times-catering-industry,8.51
+C governed,q35,How do I get a one-off exemption to open late for a special night?,dispensation-closing-times-catering-industry,,sales-tobacco,10.22
+C governed,q36,My kitchen staff work in a loud environment. Do I need hearing protection rules?,harmful-noise-levels,1.0,harmful-noise-levels,15.94
+C governed,q37,What is the minimum floor area for an alcohol licence?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,18.17
+C governed,q38,What ventilation rules apply to a restaurant?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,10.58
+C governed,q39,Does my restaurant have to be accessible for wheelchair users?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,6.64
+C governed,q40,What fire safety rules apply to my restaurant?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,13.27
+C governed,q41,Neighbours complain about noise from my bar. Which rules apply?,noise-regulations,1.0,noise-regulations,6.25
+C governed,q42,Where can I find the noise limits for my location?,noise-regulations,1.0,noise-regulations,6.43
+C governed,q43,Can I give a voucher instead of a refund when I cannot deliver an order?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,17.07
+C governed,q44,How long must a gift card stay valid?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,14.72
+C governed,q45,Do I need an operating permit to open a restaurant?,operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,12.13
+C governed,q46,I am taking over an existing restaurant. Do I need a new operating permit?,operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,20.24
+C governed,q47,What happens if I run my cafe without the right permit?,operating-permit-catering-establishment,4.0,applying-market-permit,7.08
+C governed,q48,Is my foreign chef diploma recognised in the Netherlands?,professional-qualifications,1.0,professional-qualifications,13.66
+C governed,q49,What is the General Municipal By-Law and why does it matter for my restaurant?,public-order-and-safety,3.0,event-licence,11.49
+C governed,q50,Can I hire a 15-year-old to work in my restaurant?,employment-young-people,1.0,employment-young-people,14.26
+C governed,q51,What work can 16 and 17-year-olds do in hospitality?,employment-young-people,1.0,employment-young-people,12.94
+C governed,q52,Can students do holiday work in my kitchen?,employment-young-people,1.0,employment-young-people,10.54
+C governed,q53,Can I sell cigarettes in my restaurant?,sales-tobacco,1.0,sales-tobacco,8.84
+C governed,q54,Can I display tobacco packs behind my counter?,sales-tobacco,1.0,sales-tobacco,11.7
+C governed,q55,When am I allowed to receive deliveries from suppliers in the city centre?,supply-times,,employment-young-people,5.65
+C governed,q56,Can I get an exemption from loading and unloading times?,supply-times,1.0,supply-times,25.07
+C governed,q57,How do I check the identity of a new employee?,verifying-identity-documents,1.0,verifying-identity-documents,12.96
+C governed,q58,How long must I keep a copy of my employee's ID?,verifying-identity-documents,1.0,verifying-identity-documents,18.2
+C governed,q59,How do I check if a new employee is allowed to work in the Netherlands?,verifying-identity-documents,1.0,verifying-identity-documents,11.44
+C governed,q60,Do I need a permit to put a menu board on the pavement?,stalls-displays-kiddie-rides,6.0,applying-food-hygiene-haccp-principles,4.56
+C governed,q61,Do I pay tax for using municipal land for my terrace or display?,municipal-tax-encroachments-public-land,2.0,stalls-displays-kiddie-rides,19.41
+C governed,q62,Do I need a permit for a gaming machine in my cafe?,permit-gaming-machine-amusement-arcade,1.0,permit-gaming-machine-amusement-arcade,14.54
+C governed,q63,I want to run a food stand at a festival. Which hygiene rules apply?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,9.93
+C governed,q64,Can I sell alcohol at a market or event stall?,selling-serving-alcohol,1.0,selling-serving-alcohol,15.94
+C governed,q65,Do I need an event licence for a street party in front of my restaurant?,event-licence,1.0,event-licence,11.76
+C governed,q66,Do I need a permit to rebuild my restaurant kitchen?,layout-and-construction-requirements-for-catering-establishments;operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,7.49
+C governed,q67,I run a food truck that moves around the city. Which licence do I need?,applying-market-traders-licence;applying-street-traders-licence,6.0,ban-smoking-workplace,6.06
+C governed,q68,Do I need permission to sell food at a weekly market?,applying-market-permit,2.0,applying-market-traders-licence,8.21
+D governed + partner words,q01,Do I need a food safety plan for my restaurant kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,11.11
+D governed + partner words,q02,What is a hygiene code and do I have to follow one?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,10.82
+D governed + partner words,q03,How do I tell guests about allergens in dishes that are not pre-packed?,applying-food-hygiene-haccp-principles;labelling-food,1.0,labelling-food,10.0
+D governed + partner words,q04,What should I do about mice or insects in my kitchen?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,7.85
+D governed + partner words,q05,I cook meals at home and sell them online. Which hygiene rules apply?,applying-food-hygiene-haccp-principles,2.0,selling-serving-alcohol,9.28
+D governed + partner words,q06,Which allergens must be listed on the label of pre-packed meals I sell?,labelling-food,1.0,labelling-food,17.53
+D governed + partner words,q07,What is the difference between best before and use by dates?,labelling-food,1.0,labelling-food,13.67
+D governed + partner words,q08,Can I put health claims like 'low fat' on my packaged desserts?,labelling-food,1.0,labelling-food,12.0
+D governed + partner words,q09,What must the label say if there is a risk of cross-contamination with nuts?,labelling-food,1.0,labelling-food,27.56
+D governed + partner words,q10,Do I need to register my food business with the NVWA?,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,1.0,registration-and-accreditation-netherlands-food-and-consumer-product-safety-authority,14.18
+D governed + partner words,q11,Who checks if the food products I sell are safe?,commodities-act,7.0,applying-food-hygiene-haccp-principles,8.53
+D governed + partner words,q12,How do I report an unsafe product?,commodities-act,1.0,commodities-act,16.83
+D governed + partner words,q13,Do customers have to pay extra for a plastic takeaway container?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,18.01
+D governed + partner words,q14,How much should I charge for a disposable plastic coffee cup?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,26.16
+D governed + partner words,q15,Can I give plastic cups for free if guests drink on site?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,23.38
+D governed + partner words,q16,Can customers bring their own container for takeaway food?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,26.44
+D governed + partner words,q17,Are delivery orders in plastic containers covered by the plastic rules?,customers-must-pay-for-plastic-cups-and-containers,1.0,customers-must-pay-for-plastic-cups-and-containers,20.26
+D governed + partner words,q18,Do I need an alcohol licence to serve beer in my restaurant?,selling-serving-alcohol,1.0,selling-serving-alcohol,14.44
+D governed + partner words,q19,How must staff check the age of customers who buy alcohol?,selling-serving-alcohol,1.0,selling-serving-alcohol,11.4
+D governed + partner words,q20,Can I sell wine online with food delivery orders?,selling-serving-alcohol,1.0,selling-serving-alcohol,13.06
+D governed + partner words,q21,What is the Register of Social Hygiene?,selling-serving-alcohol,1.0,selling-serving-alcohol,12.57
+D governed + partner words,q22,What are the conditions for getting an alcohol licence?,selling-serving-alcohol,1.0,selling-serving-alcohol,9.55
+D governed + partner words,q23,How do age checks work when alcohol is sold through a web shop?,selling-serving-alcohol,1.0,selling-serving-alcohol,15.96
+D governed + partner words,q24,Do I need a licence to play background music in my restaurant?,licences-playing-music,1.0,licences-playing-music,21.73
+D governed + partner words,q25,How much does a music licence cost?,licences-playing-music,1.0,licences-playing-music,15.13
+D governed + partner words,q26,Can I show a football match on TV to my guests?,applying-for-licence-use-television-images,1.0,applying-for-licence-use-television-images,22.33
+D governed + partner words,q27,Do I need a permit to put tables outside my restaurant?,terrace-permit,1.0,terrace-permit,10.13
+D governed + partner words,q28,Can my municipality limit my terrace to a season?,terrace-permit,1.0,terrace-permit,12.44
+D governed + partner words,q29,What does a terrace permit cost?,terrace-permit;municipal-tax-encroachments-public-land,1.0,terrace-permit,11.46
+D governed + partner words,q30,Are guests allowed to smoke on my terrace?,terrace-permit;ban-smoking-workplace,1.0,terrace-permit,15.63
+D governed + partner words,q31,Can I have a smoking room inside my cafe?,ban-smoking-workplace,1.0,ban-smoking-workplace,12.48
+D governed + partner words,q32,Does the smoking ban also cover e-cigarettes and herbal products?,ban-smoking-workplace,1.0,ban-smoking-workplace,20.35
+D governed + partner words,q33,What is the fine for breaking the smoking ban?,ban-smoking-workplace,1.0,ban-smoking-workplace,12.95
+D governed + partner words,q34,Can I stay open later than the normal closing time?,dispensation-closing-times-catering-industry,1.0,dispensation-closing-times-catering-industry,12.72
+D governed + partner words,q35,How do I get a one-off exemption to open late for a special night?,dispensation-closing-times-catering-industry,1.0,dispensation-closing-times-catering-industry,27.54
+D governed + partner words,q36,My kitchen staff work in a loud environment. Do I need hearing protection rules?,harmful-noise-levels,1.0,harmful-noise-levels,21.37
+D governed + partner words,q37,What is the minimum floor area for an alcohol licence?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,17.2
+D governed + partner words,q38,What ventilation rules apply to a restaurant?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,8.21
+D governed + partner words,q39,Does my restaurant have to be accessible for wheelchair users?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,7.24
+D governed + partner words,q40,What fire safety rules apply to my restaurant?,layout-and-construction-requirements-for-catering-establishments,1.0,layout-and-construction-requirements-for-catering-establishments,10.68
+D governed + partner words,q41,Neighbours complain about noise from my bar. Which rules apply?,noise-regulations,1.0,noise-regulations,10.64
+D governed + partner words,q42,Where can I find the noise limits for my location?,noise-regulations,1.0,noise-regulations,9.59
+D governed + partner words,q43,Can I give a voucher instead of a refund when I cannot deliver an order?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,21.11
+D governed + partner words,q44,How long must a gift card stay valid?,offering-credit-notes-or-vouchers,1.0,offering-credit-notes-or-vouchers,15.25
+D governed + partner words,q45,Do I need an operating permit to open a restaurant?,operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,15.4
+D governed + partner words,q46,I am taking over an existing restaurant. Do I need a new operating permit?,operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,22.97
+D governed + partner words,q47,What happens if I run my cafe without the right permit?,operating-permit-catering-establishment,3.0,permit-gaming-machine-amusement-arcade,9.18
+D governed + partner words,q48,Is my foreign chef diploma recognised in the Netherlands?,professional-qualifications,1.0,professional-qualifications,16.07
+D governed + partner words,q49,What is the General Municipal By-Law and why does it matter for my restaurant?,public-order-and-safety,3.0,event-licence,11.88
+D governed + partner words,q50,Can I hire a 15-year-old to work in my restaurant?,employment-young-people,1.0,employment-young-people,14.2
+D governed + partner words,q51,What work can 16 and 17-year-olds do in hospitality?,employment-young-people,1.0,employment-young-people,15.31
+D governed + partner words,q52,Can students do holiday work in my kitchen?,employment-young-people,1.0,employment-young-people,7.38
+D governed + partner words,q53,Can I sell cigarettes in my restaurant?,sales-tobacco,1.0,sales-tobacco,7.98
+D governed + partner words,q54,Can I display tobacco packs behind my counter?,sales-tobacco,1.0,sales-tobacco,11.72
+D governed + partner words,q55,When am I allowed to receive deliveries from suppliers in the city centre?,supply-times,1.0,supply-times,16.26
+D governed + partner words,q56,Can I get an exemption from loading and unloading times?,supply-times,1.0,supply-times,25.62
+D governed + partner words,q57,How do I check the identity of a new employee?,verifying-identity-documents,1.0,verifying-identity-documents,12.99
+D governed + partner words,q58,How long must I keep a copy of my employee's ID?,verifying-identity-documents,1.0,verifying-identity-documents,19.54
+D governed + partner words,q59,How do I check if a new employee is allowed to work in the Netherlands?,verifying-identity-documents,1.0,verifying-identity-documents,13.2
+D governed + partner words,q60,Do I need a permit to put a menu board on the pavement?,stalls-displays-kiddie-rides,1.0,stalls-displays-kiddie-rides,16.19
+D governed + partner words,q61,Do I pay tax for using municipal land for my terrace or display?,municipal-tax-encroachments-public-land,1.0,municipal-tax-encroachments-public-land,21.29
+D governed + partner words,q62,Do I need a permit for a gaming machine in my cafe?,permit-gaming-machine-amusement-arcade,1.0,permit-gaming-machine-amusement-arcade,18.22
+D governed + partner words,q63,I want to run a food stand at a festival. Which hygiene rules apply?,applying-food-hygiene-haccp-principles,1.0,applying-food-hygiene-haccp-principles,12.34
+D governed + partner words,q64,Can I sell alcohol at a market or event stall?,selling-serving-alcohol,1.0,selling-serving-alcohol,16.43
+D governed + partner words,q65,Do I need an event licence for a street party in front of my restaurant?,event-licence,1.0,event-licence,16.31
+D governed + partner words,q66,Do I need a permit to rebuild my restaurant kitchen?,layout-and-construction-requirements-for-catering-establishments;operating-permit-catering-establishment,1.0,operating-permit-catering-establishment,7.46
+D governed + partner words,q67,I run a food truck that moves around the city. Which licence do I need?,applying-market-traders-licence;applying-street-traders-licence,1.0,applying-street-traders-licence,7.32
+D governed + partner words,q68,Do I need permission to sell food at a weekly market?,applying-market-permit,1.0,applying-market-permit,12.21
